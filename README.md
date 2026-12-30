@@ -8,7 +8,7 @@ The main purpose of this project is to provide a centralized platform where user
 
 ## Technologies Used
 
-- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Frontend:** React.js, HTML5, CSS3
 - **Backend:** Python, Django
 - **API:** Django REST Framework
 - **Database:** MySQL
